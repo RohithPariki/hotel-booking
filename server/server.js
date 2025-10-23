@@ -19,7 +19,7 @@ await connectCloudinary();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://stayza.vercel.app", 
+  "https://stop.vercel.app", 
 ];
 
 //API to listen Stripe Webhook

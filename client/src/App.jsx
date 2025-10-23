@@ -13,7 +13,7 @@ const App = () => {
   const isAdmin = useLocation().pathname.includes("admin");
   const { showHotelReg } = useAppContext();
   return (
-    <div>
+    <div className="min-h-screen bg-slate-900 text-slate-100">
       {!isAdmin && <Navbar />}
       {showHotelReg && <HotelRegister />}
       <Toaster />

@@ -31,11 +31,11 @@ const Hero = () => {
       </p>
 
       {/* Form Section */}
-      <form onSubmit={onSubmit} className="bg-white text-gray-500 rounded-lg px-6 py-6 flex flex-col md:flex-row md:gap-6 mt-8 shadow-lg outfit">
+      <form onSubmit={onSubmit} className="bg-slate-800 text-slate-100 rounded-lg px-6 py-6 flex flex-col md:flex-row md:gap-6 mt-8 shadow-lg outfit">
         {/* Destination Input */}
         <div className="flex flex-col w-full md:w-1/4">
           <div className="flex items-center gap-2 mb-2">
-            <FaMapMarkerAlt className="w-4 h-4 text-gray-900" />
+            <FaMapMarkerAlt className="w-4 h-4 text-slate-100" />
             <label htmlFor="destinationInput">Destination</label>
           </div>
           <input
@@ -45,7 +45,7 @@ const Hero = () => {
             value={destination}
             onChange={(e) => setDestination(e.target.value)}
             type="text"
-            className="rounded border border-gray-200 px-3 py-2 text-sm outline-none"
+            className="rounded border border-slate-600 bg-slate-700 text-slate-100 px-3 py-2 text-sm outline-none"
             placeholder="Type here"
             required
           />
@@ -59,26 +59,26 @@ const Hero = () => {
         {/* Check-in Date */}
         <div className="flex flex-col w-full md:w-1/4">
           <div className="flex items-center gap-2 mb-2">
-            <FaCalendarAlt className="w-4 h-4 text-gray-900" />
+            <FaCalendarAlt className="w-4 h-4 text-slate-100" />
             <label htmlFor="checkIn">Check in</label>
           </div>
           <input
             id="checkIn"
             type="date"
-            className="rounded border border-gray-200 px-3 py-2 text-sm outline-none"
+            className="rounded border border-slate-600 bg-slate-700 text-slate-100 px-3 py-2 text-sm outline-none"
           />
         </div>
 
         {/* Check-out Date */}
         <div className="flex flex-col w-full md:w-1/4">
           <div className="flex items-center gap-2 mb-2">
-            <FaCalendarAlt className="w-4 h-4 text-gray-900" />
+            <FaCalendarAlt className="w-4 h-4 text-slate-100" />
             <label htmlFor="checkOut">Check out</label>
           </div>
           <input
             id="checkOut"
             type="date"
-            className="rounded border border-gray-200 px-3 py-2 text-sm outline-none"
+            className="rounded border border-slate-600 bg-slate-700 text-slate-100 px-3 py-2 text-sm outline-none"
           />
         </div>
 
@@ -92,14 +92,14 @@ const Hero = () => {
             max={4}
             id="guests"
             type="number"
-            className="rounded border border-gray-200 px-3 py-2 text-sm outline-none max-w-16 placeholder-gray-500"
+            className="rounded border border-slate-600 bg-slate-700 text-slate-100 px-3 py-2 text-sm outline-none max-w-16 placeholder-slate-400"
             placeholder="0"
           />
         </div>
 
         {/* Submit Button */}
-        <button className="flex items-center justify-center gap-2 rounded-md bg-black py-2 px-6 text-white mt-6 md:mt-0 cursor-pointer">
-          <FaSearch className="w-4 h-4 text-white" />
+        <button className="flex items-center justify-center gap-2 rounded-md bg-slate-100 py-2 px-6 text-slate-900 mt-6 md:mt-0 cursor-pointer hover:bg-slate-200 transition">
+          <FaSearch className="w-4 h-4 text-slate-900" />
           <span>Search</span>
         </button>
       </form>

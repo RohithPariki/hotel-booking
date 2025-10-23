@@ -78,7 +78,7 @@ const Hotels = () => {
 
   if (!user) {
     return (
-      <div className="px-4 py-20 text-center text-lg text-gray-700">
+      <div className="px-4 py-20 text-center text-lg text-slate-300">
         Please log in to view available hotel rooms.
       </div>
     );
@@ -91,7 +91,7 @@ const Hotels = () => {
         <div className="lg:hidden flex justify-between items-center mb-6">
           <button
             onClick={() => setShowMobileFilter(!showMobileFilter)}
-            className="flex items-center gap-2 px-5 py-2 rounded-full border border-black text-black hover:bg-black hover:text-white transition-all duration-200"
+            className="flex items-center gap-2 px-5 py-2 rounded-full border border-slate-100 text-slate-100 hover:bg-slate-100 hover:text-slate-900 transition-all duration-200"
           >
             <FaFilter className="text-sm" />
             <span className="text-sm font-medium uppercase tracking-wide">
@@ -103,21 +103,21 @@ const Hotels = () => {
         <div className="flex flex-col lg:flex-row gap-6">
           {/* Filters */}
           {(showMobileFilter || isDesktop) && (
-            <div className="w-full lg:w-1/4 bg-white border border-gray-200 shadow-sm p-6 outfit">
-              <h3 className="text-xl font-semibold text-black mb-5">Filters</h3>
-              <form className="space-y-6 text-sm text-gray-800">
+            <div className="w-full lg:w-1/4 bg-slate-800 border border-slate-600 shadow-sm p-6 outfit">
+              <h3 className="text-xl font-semibold text-slate-100 mb-5">Filters</h3>
+              <form className="space-y-6 text-sm text-slate-200">
                 {/* Room Type */}
                 <div>
-                  <p className="font-semibold mb-3 uppercase text-xs text-gray-500 tracking-wider">
+                  <p className="font-semibold mb-3 uppercase text-xs text-slate-400 tracking-wider">
                     Room Type
                   </p>
                   {ROOM_TYPES.map((type) => (
-                    <label key={type} className="flex items-center space-x-2 mb-2 cursor-pointer hover:text-black">
+                    <label key={type} className="flex items-center space-x-2 mb-2 cursor-pointer hover:text-slate-100">
                       <input
                         type="checkbox"
                         checked={filters.roomTypes.includes(type)}
                         onChange={(e) => handleFilterChange(e.target.checked, "roomTypes", type)}
-                        className="accent-black h-4 w-4 border border-gray-300 rounded"
+                        className="accent-slate-100 h-4 w-4 border border-slate-500 rounded"
                       />
                       <span>{type}</span>
                     </label>
@@ -126,16 +126,16 @@ const Hotels = () => {
 
                 {/* Price Range */}
                 <div>
-                  <p className="font-semibold mb-3 uppercase text-xs text-gray-500 tracking-wider">
+                  <p className="font-semibold mb-3 uppercase text-xs text-slate-400 tracking-wider">
                     Price Range
                   </p>
                   {PRICE_RANGES.map((range) => (
-                    <label key={range} className="flex items-center space-x-2 mb-2 cursor-pointer hover:text-black">
+                    <label key={range} className="flex items-center space-x-2 mb-2 cursor-pointer hover:text-slate-100">
                       <input
                         type="checkbox"
                         checked={filters.priceRanges.includes(range)}
                         onChange={(e) => handleFilterChange(e.target.checked, "priceRanges", range)}
-                        className="accent-black h-4 w-4 border border-gray-300 rounded"
+                        className="accent-slate-100 h-4 w-4 border border-slate-500 rounded"
                       />
                       <span>{range}</span>
                     </label>
@@ -144,17 +144,17 @@ const Hotels = () => {
 
                 {/* Sort By */}
                 <div>
-                  <p className="font-semibold mb-3 uppercase text-xs text-gray-500 tracking-wider">
+                  <p className="font-semibold mb-3 uppercase text-xs text-slate-400 tracking-wider">
                     Sort By
                   </p>
                   {SORT_OPTIONS.map((option) => (
-                    <label key={option} className="flex items-center space-x-2 cursor-pointer hover:text-black">
+                    <label key={option} className="flex items-center space-x-2 cursor-pointer hover:text-slate-100">
                       <input
                         type="radio"
                         name="sort"
                         checked={sortOption === option}
                         onChange={() => handleSortChange(option)}
-                        className="accent-black h-4 w-4 border border-gray-300 rounded"
+                        className="accent-slate-100 h-4 w-4 border border-slate-500 rounded"
                       />
                       <span>{option}</span>
                     </label>
@@ -168,11 +168,11 @@ const Hotels = () => {
           <div className="w-full lg:w-3/4 space-y-10">
             <h1 className="playfair text-3xl">Hotel Rooms</h1>
             {filteredRooms.length === 0 ? (
-              <p className="text-gray-600">No rooms match your filters.</p>
+              <p className="text-slate-400">No rooms match your filters.</p>
             ) : (
               filteredRooms.map((room) => (
                 <div key={room._id}>
-                  <div className="flex flex-col md:flex-row gap-4 bg-white rounded-xl overflow-hidden cursor-pointer">
+                  <div className="flex flex-col md:flex-row gap-4 bg-slate-800 rounded-xl overflow-hidden cursor-pointer">
                     <img
                       src={room.images[0]}
                       alt={room.hotel.name}
@@ -181,17 +181,17 @@ const Hotels = () => {
                     />
                     <div className="p-5 flex flex-col justify-between w-full">
                       <div>
-                        <h2 className="text-2xl font-semibold text-gray-800 cursor-pointer playfair">
+                        <h2 className="text-2xl font-semibold text-slate-100 cursor-pointer playfair">
                           {room.hotel.name}
                         </h2>
-                        <p className="text-sm text-gray-500 mt-1 outfit">
+                        <p className="text-sm text-slate-400 mt-1 outfit">
                           {room.hotel.address}
                         </p>
                         <div className="flex flex-wrap gap-2 mt-3 outfit">
                           {room.amenities.map((tag, idx) => (
                             <span
                               key={idx}
-                              className="flex items-center gap-1 bg-gray-100 text-sm text-gray-700 px-3 py-1 rounded-full"
+                              className="flex items-center gap-1 bg-slate-700 text-sm text-slate-200 px-3 py-1 rounded-full"
                             >
                               {amenityIcons[tag]} {tag}
                             </span>
@@ -200,31 +200,31 @@ const Hotels = () => {
                       </div>
                       <div className="mt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between outfit">
                         <div>
-                          <p className="text-lg font-semibold text-black">
+                          <p className="text-lg font-semibold text-slate-100">
                             ${room.pricePerNight}
-                            <span className="text-sm font-normal text-gray-500"> / night</span>
+                            <span className="text-sm font-normal text-slate-400"> / night</span>
                           </p>
-                          <p className="text-sm text-gray-600 flex items-center gap-1 mt-1">
+                          <p className="text-sm text-slate-400 flex items-center gap-1 mt-1">
                             <FaStar className="text-yellow-500" /> {room.rating}
                           </p>
                         </div>
                         <button
                           onClick={() => navigate(`/hotels/${room._id}`)}
-                          className="mt-3 sm:mt-0 bg-black text-white px-6 py-2 rounded hover:bg-gray-900 transition cursor-pointer"
+                          className="mt-3 sm:mt-0 bg-slate-100 text-slate-900 px-6 py-2 rounded hover:bg-slate-200 transition cursor-pointer"
                         >
                           Book Now
                         </button>
                       </div>
                     </div>
                   </div>
-                  <hr className="my-6 border-gray-300" />
+                  <hr className="my-6 border-slate-600" />
                 </div>
               ))
             )}
           </div>
         </div>
       </div>
-      <div className="bg-gray-100">
+      <div className="bg-slate-800">
         <Footer className="pt-15" />
       </div>
     </>

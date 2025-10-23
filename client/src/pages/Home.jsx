@@ -14,10 +14,10 @@ const Home = () => {
   
   if (loading) {
     return (
-      <div className="fixed inset-0 z-50 flex items-center justify-center bg-white">
+      <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900">
         <div className="flex flex-col items-center">
-          <div className="w-16 h-16 border-4 border-black border-t-transparent rounded-full animate-spin"></div>
-          <p className="mt-4 text-sm tracking-widest text-gray-700 uppercase">Loading...</p>
+          <div className="w-16 h-16 border-4 border-slate-100 border-t-transparent rounded-full animate-spin"></div>
+          <p className="mt-4 text-sm tracking-widest text-slate-100 uppercase">Loading...</p>
         </div>
       </div>
     );
@@ -36,13 +36,13 @@ const Home = () => {
       <div className="flex items-center justify-center">
         <Featured />
       </div>
-      <div className="flex items-center justify-center bg-gray-100">
+      <div className="flex items-center justify-center bg-slate-800">
         <Testimonial />
       </div>
       <div className="flex items-center justify-center">
         <Newsletter />
       </div>
-      <div className="bg-gray-100">
+      <div className="bg-slate-800">
         <Footer />
       </div>
     </div>

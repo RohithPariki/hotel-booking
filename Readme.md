@@ -1,4 +1,4 @@
-# Stayza 🏨
+# Stop 🏨
 
 A full-featured MERN stack hotel booking platform where companies can list their hotels, manage bookings, and track payments — while users can explore, book hotels, and pay securely using Stripe.
 
@@ -8,13 +8,13 @@ A full-featured MERN stack hotel booking platform where companies can list their
 
 ## 🔗 Live Demo
 
-👉 [Visit Stayza](https://stayza.vercel.app)
+👉 [Visit Stop](https://stop.vercel.app)
 
 ---
 
 ## 🛠️ Tech Stack
 
-Stayza is powered by the following technologies:
+Stop is powered by the following technologies:
 
 | Technology                                                                                                           | Description               |
 | -------------------------------------------------------------------------------------------------------------------- | ------------------------- |

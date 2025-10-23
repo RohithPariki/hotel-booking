@@ -8,7 +8,7 @@ const Featured = () => {
     <div className="w-full px-4 sm:px-8 lg:px-16 pt-70 pb-15 md:pt-25">
       <div className="text-center mb-12">
         <p className="text-4xl font-serif playfair">Featured Destination</p>
-        <p className="pt-3 text-gray-600 max-w-2xl mx-auto font-light outfit">
+        <p className="pt-3 text-slate-300 max-w-2xl mx-auto font-light outfit">
           Discover our handpicked selection of exceptional properties around the
           world, offering unparalleled luxury and unforgettable experiences.
         </p>

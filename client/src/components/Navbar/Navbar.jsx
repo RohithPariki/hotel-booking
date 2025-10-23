@@ -32,26 +32,26 @@ const Navbar = () => {
   const isHotelPage = location.pathname.includes("hotel");
   const isBookingPage = location.pathname.includes("my-bookings");
 
-  // Dynamic navbar styles based on URL
+  // Dynamic navbar styles based on URL - Dark mode
   const navBg =
     isHotelPage || isBookingPage
-      ? "bg-white shadow-md"
+      ? "bg-slate-800 shadow-md"
       : isScrolled
-      ? "bg-white/80 shadow-md backdrop-blur-sm"
+      ? "bg-slate-800/90 shadow-md backdrop-blur-sm"
       : "bg-transparent";
   const textColor =
     isHotelPage || isBookingPage
-      ? "text-black"
+      ? "text-slate-100"
       : isScrolled
-      ? "text-black"
-      : "text-white";
+      ? "text-slate-100"
+      : "text-slate-100";
   const iconColor =
     isHotelPage || isBookingPage
-      ? "text-black"
+      ? "text-slate-100"
       : isScrolled
-      ? "text-black"
-      : "text-white";
-  const borderColor = isScrolled ? "border-black" : "border-white";
+      ? "text-slate-100"
+      : "text-slate-100";
+  const borderColor = isScrolled ? "border-slate-100" : "border-slate-100";
 
   return (
     <nav
@@ -103,7 +103,7 @@ const Navbar = () => {
           ) : (
             <button
               onClick={openSignIn}
-              className="bg-black text-white px-6 py-2 rounded-full hover:bg-slate-900 transition cursor-pointer"
+              className="bg-slate-100 text-slate-900 px-6 py-2 rounded-full hover:bg-slate-200 transition cursor-pointer"
             >
               Login
             </button>
@@ -131,11 +131,11 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`fixed top-0 left-0 w-full h-screen text-gray-800 flex flex-col items-center justify-center gap-6 transition-transform duration-500 z-50 bg-white/90 background-blur-xl
+        className={`fixed top-0 left-0 w-full h-screen text-slate-100 flex flex-col items-center justify-center gap-6 transition-transform duration-500 z-50 bg-slate-800/95 background-blur-xl
         ${isMenuOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
         <button
-          className="absolute top-4 right-4 text-black"
+          className="absolute top-4 right-4 text-slate-100"
           onClick={() => setIsMenuOpen(false)}
           aria-label="Close Menu"
         >
@@ -168,7 +168,7 @@ const Navbar = () => {
         {!user && (
           <button
             onClick={openSignIn}
-            className="bg-black text-white px-8 py-2 rounded-full hover:bg-gray-800 transition"
+            className="bg-slate-100 text-slate-900 px-8 py-2 rounded-full hover:bg-slate-200 transition"
           >
             Login
           </button>

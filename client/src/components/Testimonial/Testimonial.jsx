@@ -39,8 +39,8 @@ const Testimonial = () => {
     <div className="w-full px-4 sm:px-8 lg:px-16 pt-20 pb-15">
       <div className="text-center">
         <p className="text-4xl font-serif">What Our Guests Say</p>
-        <p className="pt-3 text-gray-600 max-w-2xl mx-auto font-light outfit">
-          Discover what makes Stayza the go-to option for those who demand
+        <p className="pt-3 text-slate-300 max-w-2xl mx-auto font-light outfit">
+          Discover what makes Stop the go-to option for those who demand
           only the best. Our guests trust us to provide exceptional stays that
           exceed expectations at every turn.
         </p>
@@ -51,7 +51,7 @@ const Testimonial = () => {
         {testimonials.map((testimonial) => (
           <div
             key={testimonial.id}
-            className="bg-white p-6 rounded-xl shadow-md max-w-md mx-auto"
+            className="bg-slate-800 p-6 rounded-xl shadow-md max-w-md mx-auto"
           >
             <div className="flex items-center gap-3">
               <img
@@ -62,7 +62,7 @@ const Testimonial = () => {
               />
               <div>
                 <p className="font-playfair text-xl playfair">{testimonial.name}</p>
-                <p className="text-gray-500 outfit">{testimonial.address}</p>
+                <p className="text-slate-400 outfit">{testimonial.address}</p>
               </div>
             </div>
             <div className="flex items-center gap-1 mt-4">
@@ -70,11 +70,11 @@ const Testimonial = () => {
               {Array.from({ length: 5 }).map((_, index) => (
                 <FaStar
                   key={index}
-                  className={index < testimonial.rating ? "text-yellow-400" : "text-gray-300"}
+                  className={index < testimonial.rating ? "text-yellow-400" : "text-slate-500"}
                 />
               ))}
             </div>
-            <p className="text-gray-500 mt-4 outfit">{`"${testimonial.review}"`}</p>
+            <p className="text-slate-300 mt-4 outfit">{`"${testimonial.review}"`}</p>
           </div>
         ))}
       </div>
